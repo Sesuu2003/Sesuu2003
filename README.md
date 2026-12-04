@@ -5,7 +5,6 @@
 
 
 - 🔭 I’m currently working on [UNO! PRAISE](https://github.com/Sesuu2003/Uno-PRAISE)
-- 🌱 I’m currently learning Java
 
 
 ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=Flat-square&logo=css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=Flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=Flat-square&logo=javascript&logoColor=%23F7DF1E)
